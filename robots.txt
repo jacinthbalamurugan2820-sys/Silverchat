@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jacinthbalamurugan2820-sys.github.io/Silverchat/sitemap.xml
