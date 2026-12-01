@@ -1,0 +1,36 @@
+{
+  "id": "/Silverchat/",
+  "name": "SilverChat",
+  "short_name": "SilverChat",
+  "description": "Chat, connect and share with SilverChat.",
+  "start_url": "/Silverchat/",
+  "scope": "/Silverchat/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0015",
+  "theme_color": "#170321",
+  "categories": [
+    "social",
+    "communication"
+  ],
+  "icons": [
+    {
+      "src": "/Silverchat/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Silverchat/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Silverchat/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
